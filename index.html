@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css">
+
+  <title>Portfolio</title>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="left">
+      <a href="/">Bharadwaj</a>
+    </div>
+
+    <div class="right">
+      <a href="https://github.com/Bharadwajvodnala" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>
+        <span>Github</span>
+      </a>
+      
+      <a href="http://www.linkedin.com/in/Bharadwaj22" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-linkedin"></i>
+        <span>Linkedin</span>
+      </a>
+      
+      <a href="mailto:bharadwajvodnala24@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+        <span>Email</span>
+      </a>
+       <a href="Bharadwaj Resume.pdf" download>
+        <i class="fa-solid fa-file-arrow-down"></i>
+        <span>Resume</span>
+       </a>
+      </div>
+  </nav>
+
+  <main>
+    <!-- SECTION 1: Main-->
+    <section class="Main-section">
+      <div class="text">
+        <h2>Hi, I'm Bharadwaj </h2>
+        <p>A Passionate Full Stack Developer With Expertise In Frontend And Backend Technologies. I Love Creating Beautiful And Functional Web Applications, Focusing On Clean Code And Great User Experience.</p>
+
+        <div class="links">
+          <a href="#skills">
+            <i class="fa-solid fa-code"></i>
+            <span>Skills</span>
+          </a>
+          
+          <a href="#Education">
+            <i class="fa-solid fa-pen"></i>
+            <span>Education</span>
+          </a>
+          
+          <a href="#contact">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Feedback</span>
+          </a>
+
+          <a href="#projects">
+           <i class="fa-solid fa-diagram-project"></i>
+            <span>Projects</span>
+          </a>
+
+           <a href="tel:+919390809530">
+           <i class="fa-solid fa-phone"></i>
+            <span>Phone</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="headshot">
+        <img src="images/1.jpeg" alt="Bharadwaj headshot">
+      </div>
+    </section>
+
+    <!-- SECTION 2: Skills -->
+    <section id="skills" class="skills-section">
+      <h2>Skills</h2>
+      <div class="text">
+      </div>
+
+      <div class="cells">
+        <div class="cell">
+          <img src="images/html-logo.webp" alt="html logo">
+          <span>HTML</span>
+        </div>
+        
+        <div class="cell">
+          <img src="images/css-logo.webp" alt="css logo">
+          <span>CSS</span>
+        </div>
+        
+        <div class="cell">
+          <img src="images/javascript-logo.webp" alt="javascript logo">
+          <span>JavaScript</span>
+        </div>
+        
+        <div class="cell">
+          <img src="images/icons8-python-48.png" alt="node logo">
+          <span>Python</span>
+        </div>
+        
+        <div class="cell">
+          <img src="images/react-logo.webp" alt="react logo">
+          <span>React.js</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Education -->
+    <section id="Education" class="Education-section">
+      <h2>Education</h2>
+
+      <div class="group">
+        <div class="person-details">
+          <img src="images/pngfind.com-education-icon-png-55817.png">
+        </div>
+        <div class="text">
+          <ul>
+      <li>2025-B.Tech, Vaageswari College Of Engineering, Karimnagar.</li>
+      <li>2021-Intermediate, Sai Sri Junior college, Sircilla.</li>
+      <li>2019-SSC, Rainbow English Medium High School, Sircilla.</li>
+    </ul>
+          
+        </div>
+      </div>
+    </section>
+    <section  class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="group1">
+      <div class="project-img">
+        <img src="images/project2.jpg" alt="logo">
+      </div>
+  <div class="text1">
+         <ul>
+      <li>Pedective Maintenanace For Factory Equipment (Using Python)</li>
+      <li>Emergency Department Admissions With Data Mining Techniques (Using Java)</li>
+     
+    </ul>
+      </div>
+    </div>
+   </section>
+   
+
+
+   
+    <!-- SECTION 4: Contact -->
+    <section id="contact" class="contact-section">
+      <h2>Feedback</h2>
+
+      <div class="group">
+        
+        <form action="https://api.web3forms.com/submit" method="POST">
+           <input type="hidden" name="access_key" value="29818259-cc4d-4532-ab51-ad3ec6caa142">
+
+          <label for="name">Name</label>
+          <input type="text"name="name" id="name">
+
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="textarea" cols="30" rows="10"></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
